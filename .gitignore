@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+stats_*.json
+.work/
+agent-rewind-20*/
+music/
